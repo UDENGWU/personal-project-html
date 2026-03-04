@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENSG Personal Project</title>
+</head>
+<body>
+
+    <nav class="sidebar">
+        <h1>Udengwu Christian Arinzechukwu</h1>
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#education">education</a></li>
+            <li><a href="#hobbies">hobbies</a></li>
+            <li><a href="#contact">contact</a></li>
+        </ul>
+       
+    </nav>
+
+    <!-- MAIN CONTENT: each section corresponds to sidebar ID -->
+    <main class="main-content">
+
+        <!-- HOME section -->
+        <section id="home">
+            <h2>Udengwu Christian Arinzechukwu</h2>
+
+            <div>
+                <p>welcome to my personal slice of the web.</p>
+
+                <img src="./Cover-page.jpg" alt="cover image"
+                width="200"
+                height="200">
+            </div>
+            
+           
+        </section>
+
+        <!-- ABOUT section-->
+        <section id="about">
+            <h3>about me</h3>
+            <p> </p>
+             <p>I’m a beginner full stack developer passionate about building responsive and functional web applications. I enjoy learning new technologies, solving problems, and turning ideas into real-world projects. Currently growing my skills in both front-end and back-end development, one project at a time.</p>
+        </section>
+
+        <!-- EDUCATION section with structured table -->
+        <section id="education">
+            <h4>education · academic history</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Degree / certificate</th>
+                        <th>institution</th>
+                        <th>year</th>
+                        <th>notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>BA in digital media</td>
+                        <td>university of crestfall</td>
+                        <td>2018 – 2022</td>
+                        <td>graduated with distinction</td>
+                    </tr>
+                    <tr>
+                        <td>cert. front-end design</td>
+                        <td>interaction design institute</td>
+                        <td>2023</td>
+                        <td>focused on semantic html & accessibility</td>
+                    </tr>
+                    <tr>
+                        <td>high school diploma</td>
+                        <td>lakeshore secondary</td>
+                        <td>2014 – 2018</td>
+                        <td>stem focus, student council</td>
+                    </tr>
+                    <tr>
+                        <td>workshop: creative coding</td>
+                        <td>summer lab / artcenter</td>
+                        <td>2022</td>
+                        <td>generative art with p5js</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+        </section>
+
+        <!-- HOBBIES section (unordered list of interests) -->
+        <section id="hobbies">
+            <h5>hobbies & interests</h5>
+            <ul class="hobby-list">
+                <li>reading speculative fiction & essays</li>
+                <li>playing bass (very noisy, very fun)</li>
+                <li>hiking & foraging (responsible foraging!)</li>
+                <li>diving into coffee brew methods</li>
+                <li>restoring old calculators & keyboards</li>
+                <li>tending to a small balcony garden</li>
+            </ul>
+            <p>these keep me balanced and curious. always open to recommendations!</p>
+        </section>
+
+        <!-- CONTACT section with HTML form (labels, fields, textarea, submit) -->
+        <section id="contact">
+            <h5>Contact</h5>
+            <p>I'd love to hear from you — even if it's just a hello.</p>
+            
+            <form>
+                <!-- full name field with label -->
+                <div>
+                    <label for="fullname" required>full name </label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g., first Last name" required>
+                </div>
+
+                <!-- email field with label -->
+                <div>
+                    <label for="email">email address</label>
+                    <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+                </div>
+
+                <!-- message field (textarea) with label -->
+                <div>
+                    <label for="message">your message</label>
+                    <textarea id="message" name="message" placeholder="what would you like to say?"></textarea>
+                </div>
+
+                <!-- submit button -->
+                <button type="submit" class="submit-btn">send message</button>
+                <div class="note">html-only: no actual submit — but all labels & inputs properly connected.</div>
+            </form>
+        </section>
+
+        <!-- optional footer note inside main -->
+        <footer>
+           
+            
+        </footer>
+    </main>
+</body>
+</html>
